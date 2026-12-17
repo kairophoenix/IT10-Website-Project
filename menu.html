@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu | Pastaholic</title>
+    <link rel="stylesheet" href="menu.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <img id="pastaholic-logo" src="./img/pastaholic-logo.png" />
+      </div>
+
+      <div>
+        <nav aria-label="Main navigation">
+          <a href="index.html" target="_self">Home</a>
+          <a href="about.html" target="_self">About</a>
+          <a href="menu.html" target="_self">Menu</a>
+          <a href="contact.html" target="_self">Contacts</a>
+        </nav>
+      </div>
+
+      <div class="item-counter">
+        <img src="./img/shopping-cart.png" />
+        <p id="item-count">0</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="main-menu">
+        <h3>Menu</h3>
+        <div class="best-sellers">
+          <h2>Best Sellers</h2>
+          <div class="item-cards">
+            <div class="card">
+              <div class="card-image">
+                <img src="./img/shrimp-taco.jpg" />
+              </div>
+              <div class="card-info">
+                <h3 id="dish">Shrimp Taco w/ Ranch Parmesan</h3>
+                <p id="dish-desc">
+                  Crispy Seasoned shrimp in a warm tortilla topped with creamy
+                  ranch, parmesan, and fresh cruch
+                </p>
+                <div class="card-buy">
+                  <p id="price">P135</p>
+                  <a><img id="plus-icon" src="./img/plus.png" /></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-image">
+                <img src="./img/moz-sticks.jpg" />
+              </div>
+              <div class="card-info">
+                <h3 id="dish">Mozzarella Sticks (6 Pieces)</h3>
+                <p id="dish-desc">
+                  Golden crispy-coated mozzarella with a stretchy, melty center
+                  which are great for sharing
+                </p>
+                <div class="card-buy">
+                  <p id="price">P180</p>
+                  <a><img id="plus-icon" src="./img/plus.png" /></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-image">
+                <img src="./img/garlic-parmesan.jpg" />
+              </div>
+              <div class="card-info">
+                <h3 id="dish">Garlic Parmesan Chicken</h3>
+                <p id="dish-desc">
+                  Tender chicken coated in rich garlic butter and savory
+                  parmesan for bold, comforting flavor
+                </p>
+                <div class="card-buy">
+                  <p id="price">P170</p>
+                  <a><img id="plus-icon" src="./img/plus.png" /></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-image">
+                <img src="./img/shrimp-taco.jpg" />
+              </div>
+              <div class="card-info">
+                <h3 id="dish">Solo Shrimp Alfredo</h3>
+                <p id="dish-desc">
+                  Tender shrimp and pasta tossed in a smooth, cheesy Alfredo
+                  sauce, perfect for pasta lovers
+                </p>
+                <div class="card-buy">
+                  <p id="price">P130</p>
+                  <a><img id="plus-icon" src="./img/plus.png" /></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pasta">
+          <h2>Pasta</h2>
+          <div class="item-cards">
+            <div class="card">
+              <div class="card-image">
+                <img src="./img/lasagna.jfif" />
+              </div>
+              <div class="card-info">
+                <h3 id="dish">Baked Lasagna Supreme</h3>
+                <p id="dish-desc">
+                  Layers of tender pasta, rich meat sauce, and creamy bechamel
+                  baked under a golden, melted cheese crust
+                </p>
+                <div class="card-buy">
+                  <p id="price">P140</p>
+                  <select id="selections" name="portions">
+                    <option value="small">S</option>
+                    <option value="medium">M</option>
+                    <option value="large">L</option>
+                  </select>
+                  <a><img id="plus-icon" src="./img/plus.png" /></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-image">
+                <img src="./img/macaroni.jpg" />
+              </div>
+              <div class="card-info">
+                <h3 id="dish">Baked Cheesy Macaroni</h3>
+                <p id="dish-desc">
+                  Elbow macaroni tossed in a rich, savory meat sauce and topped
+                  with a thick layer of melted, golten-baked cheese
+                </p>
+                <div class="card-buy">
+                  <p id="price">P130</p>
+                  <select id="selections" name="portions">
+                    <option value="small">S</option>
+                    <option value="medium">M</option>
+                    <option value="large">L</option>
+                  </select>
+                  <a><img id="plus-icon" src="./img/plus.png" /></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-image">
+                <img src="./img/spag.jpg" />
+              </div>
+              <div class="card-info">
+                <h3 id="dish">Super Cheesy Spaghetti</h3>
+                <p id="dish-desc">
+                  Classic sweet-savory Filifino-style spaghetti loaded with meat
+                  sauce and topped generously with cheese
+                </p>
+                <div class="card-buy">
+                  <p id="price">P130</p>
+                  <select id="selections" name="portions">
+                    <option value="small">S</option>
+                    <option value="medium">M</option>
+                    <option value="large">L</option>
+                  </select>
+                  <a><img id="plus-icon" src="./img/plus.png" /></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-image">
+                <img src="./img/bolognese.jpg" />
+              </div>
+              <div class="card-info">
+                <h3 id="dish">Spaghetti Bolognese Plus</h3>
+                <p id="dish-desc">
+                  Al dente spaghetti tossed in a slow-simmered, herb-infused
+                  beef and tomato ragu
+                </p>
+                <div class="card-buy">
+                  <p id="price">P120</p>
+                  <select id="selections" name="portions">
+                    <option value="small">S</option>
+                    <option value="medium">M</option>
+                    <option value="large">L</option>
+                  </select>
+                  <a><img id="plus-icon" src="./img/plus.png" /></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="drinks">
+            <h2>Drinks</h2>
+            <div class="item-cards">
+              <div class="card">
+                <div class="card-image">
+                  <img src="./img/four-season.jpeg" />
+                </div>
+                <div class="card-info">
+                  <h3 id="dish">Four-Season Classic</h3>
+                  <p id="dish-desc">
+                    Chilled, fruity refreshments in classic tropical and citrus
+                    flavors in a light, crisp, and thirst-quenching
+                  </p>
+                  <div class="card-buy">
+                    <p id="price">P75</p>
+                    <select id="selections" name="portions">
+                      <option value="small">S</option>
+                      <option value="medium">M</option>
+                      <option value="large">L</option>
+                    </select>
+                    <a><img id="plus-icon" src="./img/plus.png" /></a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card">
+                <div class="card-image">
+                  <img src="./img/soft-drink.jpg" />
+                </div>
+                <div class="card-info">
+                  <h3 id="dish">Regular Soft Drinks</h3>
+                  <p id="dish-desc">
+                    Ice-cold, fizzy favorites to pair with any meal. Available
+                    in different sizes that suits in every occasions
+                  </p>
+                  <div class="card-buy">
+                    <p id="price">P25</p>
+                    <select id="selections" name="portions">
+                      <option value="small">S</option>
+                      <option value="large">L</option>
+                    </select>
+                    <a><img id="plus-icon" src="./img/plus.png" /></a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card">
+                <div class="card-image">
+                  <img src="./img/coffee.jpeg" />
+                </div>
+                <div class="card-info">
+                  <h3 id="dish">Brewed Coffee Classic</h3>
+                  <p id="dish-desc">
+                    Freshly brewed coffee with bold, aromatic flavor, available
+                    hot or iced for a smooth pick-me-up
+                  </p>
+                  <div class="card-buy">
+                    <p id="price">P50</p>
+                    <select id="selections" name="portions">
+                      <option value="small">S</option>
+                      <option value="medium">M</option>
+                      <option value="large">L</option>
+                    </select>
+                    <a><img id="plus-icon" src="./img/plus.png" /></a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card">
+                <div class="card-image">
+                  <img src="./img/shake.jpg" />
+                </div>
+                <div class="card-info">
+                  <h3 id="dish">Super Shake Supreme</h3>
+                  <p id="dish-desc">
+                    Thick, creamy blended shakes made cold and velvety for a
+                    sweet treat. Perfect for after meal snacks
+                  </p>
+                  <div class="card-buy">
+                    <p id="price">P80</p>
+                    <select id="selections" name="portions">
+                      <option value="small">S</option>
+                      <option value="medium">M</option>
+                      <option value="large">L</option>
+                    </select>
+                    <a><img id="plus-icon" src="./img/plus.png" /></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-left">
+        <div class="footer-left-top">
+          <img id="footer-logo" src="./img/pastaholic-logo.png" />
+          <h2>Pastaholic</h2>
+        </div>
+        <hr />
+        <div class="footer-contact">
+          <p>
+            241 Dar Subd. Brgy. 27 Bayanihan J.C. Aquino Avenue, Butuan City at
+            the back of PhilHealth or AUB
+          </p>
+          <p>0930 477 1061</p>
+        </div>
+        <p id="policy-link">Privacy Policy</p>
+      </div>
+
+      <div class="footer-center">
+        <h2>Links</h2>
+        <ul>
+          <li>Business</li>
+          <li>Products</li>
+          <li>Services</li>
+          <li>Gallery</li>
+          <li>Contact</li>
+          <li>Support</li>
+        </ul>
+      </div>
+
+      <div class="footer-right">
+        <input type="text" placeholder="Email address" />
+        <button>Subscribe</button>
+        <div class="social-links">
+          <img src="./img/facebook.png" />
+          <img src="./img/instagram.png" />
+          <img src="./img/tiktok.png" />
+          <img src="./img/email.png" />
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
